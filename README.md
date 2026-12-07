@@ -5,6 +5,8 @@ A computer engineer in the learning & application cycle · **full-stack**
 Java, Swift, TypeScript, Python,  mobile apps, open-source dev tools and AI agent systems.
 
 [LinkedIn](https://www.linkedin.com/in/furkangonel/) · [Blog](https://furkangonel.me)
+
+[Özgeçmişim (CV)](./CV.md)
 ---
 
 <br>
@@ -15,12 +17,11 @@ Java, Swift, TypeScript, Python,  mobile apps, open-source dev tools and AI agen
 * [Shift&Campaing AI API](https://github.com/furkangonel/ml_shift-campaign_model.git) - AI-Powered Campaign and Shift Management API for Cafe and Restaurant Businesses
 * [STT API](https://github.com/furkangonel/stt_service.git) - a simple **Speech-to-Text** service. Audio files are converted to text using the `faster-whisper` model.
 
-## Private
+## Products
 
-* [Lernig](https://lernig.app) - Lernig is an artificial intelligence-powered application that provides students with the tools to produce, summarize, and create presentations topics and questions for their studies.
-[App Store](https://apps.apple.com/us/app/lernig/id6751505077) · [Play Store](https://play.google.com/store/apps/details?id=defung.lernig)
-
-* [Cookie](https://cookie-ai.app) - Save recipes from socials  & ingredients to suggestions: `very soon` 
+* [Cookie](https://cookie-ai.app) - Save recipes from socials  & ingredients to suggestions.
+* [BadChord](https://badchord.defunglabs.com) - A guitar tuning app focused on personal experience.
+* [VibeCap](https://vibecap.defunglabs.com) - A mobile app that adds subtitles to short videos and automatically splits long videos into Shorts.
 
 <br>
 
